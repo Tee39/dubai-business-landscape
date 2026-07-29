@@ -1,0 +1,280 @@
+Sector,Year,NewLicenses
+ and providing services r,2023,6
+ and providing services r,2024,10
+Agriculture,2010,70
+Agriculture,2011,79
+Agriculture,2012,92
+Agriculture,2013,121
+Agriculture,2014,151
+Agriculture,2015,134
+Agriculture,2016,160
+Agriculture,2017,178
+Agriculture,2018,144
+Agriculture,2019,133
+Agriculture,2020,206
+Agriculture,2021,306
+Agriculture,2022,420
+Agriculture,2023,718
+Agriculture,2024,883
+Classification Service,2010,429
+Classification Service,2011,701
+Classification Service,2012,1164
+Classification Service,2013,2210
+Classification Service,2014,2696
+Classification Service,2015,3006
+Classification Service,2016,3208
+Classification Service,2017,3289
+Classification Service,2018,3735
+Classification Service,2019,5300
+Classification Service,2020,6050
+Classification Service,2021,9319
+Classification Service,2022,11610
+Classification Service,2023,14214
+Classification Service,2024,14102
+Construction,2010,1990
+Construction,2011,2368
+Construction,2012,2498
+Construction,2013,2781
+Construction,2014,4293
+Construction,2015,4503
+Construction,2016,4294
+Construction,2017,3927
+Construction,2018,3756
+Construction,2019,4629
+Construction,2020,5357
+Construction,2021,8842
+Construction,2022,9807
+Construction,2023,11422
+Construction,2024,14142
+Contracting,2010,92
+Contracting,2011,85
+Contracting,2012,93
+Contracting,2013,152
+Contracting,2014,190
+Contracting,2015,274
+Contracting,2016,352
+Contracting,2017,340
+Contracting,2018,259
+Contracting,2019,366
+Contracting,2020,571
+Contracting,2021,852
+Contracting,2022,871
+Contracting,2023,757
+Contracting,2024,812
+Education,2010,33
+Education,2011,47
+Education,2012,46
+Education,2013,59
+Education,2014,345
+Education,2015,738
+Education,2016,215
+Education,2017,173
+Education,2018,168
+Education,2019,216
+Education,2020,207
+Education,2021,292
+Education,2022,345
+Education,2023,387
+Education,2024,342
+"Electricity,Gas & Water",2010,7
+"Electricity,Gas & Water",2011,7
+"Electricity,Gas & Water",2012,7
+"Electricity,Gas & Water",2013,2
+"Electricity,Gas & Water",2014,3
+"Electricity,Gas & Water",2015,4
+"Electricity,Gas & Water",2016,10
+"Electricity,Gas & Water",2017,4
+"Electricity,Gas & Water",2018,11
+"Electricity,Gas & Water",2019,12
+"Electricity,Gas & Water",2020,21
+"Electricity,Gas & Water",2021,15
+"Electricity,Gas & Water",2022,26
+"Electricity,Gas & Water",2023,24
+"Electricity,Gas & Water",2024,29
+Extra Territorial Org.& Bodies,2015,1
+Extra Territorial Org.& Bodies,2016,1
+Extra Territorial Org.& Bodies,2018,1
+Extra Territorial Org.& Bodies,2022,1
+Extra Territorial Org.& Bodies,2023,1
+Financial Intermediation,2010,183
+Financial Intermediation,2011,166
+Financial Intermediation,2012,222
+Financial Intermediation,2013,319
+Financial Intermediation,2014,498
+Financial Intermediation,2015,469
+Financial Intermediation,2016,515
+Financial Intermediation,2017,557
+Financial Intermediation,2018,588
+Financial Intermediation,2019,632
+Financial Intermediation,2020,579
+Financial Intermediation,2021,1107
+Financial Intermediation,2022,1520
+Financial Intermediation,2023,1854
+Financial Intermediation,2024,2666
+Fishing,2011,1
+Fishing,2016,1
+Fishing,2021,1
+Fishing,2022,3
+Fishing,2023,1
+Fishing,2024,3
+Health & Social Work,2010,125
+Health & Social Work,2011,111
+Health & Social Work,2012,135
+Health & Social Work,2013,117
+Health & Social Work,2014,188
+Health & Social Work,2015,149
+Health & Social Work,2016,189
+Health & Social Work,2017,174
+Health & Social Work,2018,215
+Health & Social Work,2019,341
+Health & Social Work,2020,172
+Health & Social Work,2021,309
+Health & Social Work,2022,421
+Health & Social Work,2023,462
+Health & Social Work,2024,441
+Hotels,2010,853
+Hotels,2011,802
+Hotels,2012,872
+Hotels,2013,958
+Hotels,2014,884
+Hotels,2015,1143
+Hotels,2016,1363
+Hotels,2017,1548
+Hotels,2018,1681
+Hotels,2019,1969
+Hotels,2020,1895
+Hotels,2021,2642
+Hotels,2022,2871
+Hotels,2023,2831
+Hotels,2024,2834
+Manufacturing,2010,751
+Manufacturing,2011,882
+Manufacturing,2012,852
+Manufacturing,2013,783
+Manufacturing,2014,815
+Manufacturing,2015,799
+Manufacturing,2016,746
+Manufacturing,2017,837
+Manufacturing,2018,884
+Manufacturing,2019,1345
+Manufacturing,2020,1980
+Manufacturing,2021,2354
+Manufacturing,2022,2649
+Manufacturing,2023,3162
+Manufacturing,2024,3451
+Mining & Quarrying,2010,8
+Mining & Quarrying,2011,8
+Mining & Quarrying,2012,10
+Mining & Quarrying,2013,16
+Mining & Quarrying,2014,23
+Mining & Quarrying,2015,29
+Mining & Quarrying,2016,26
+Mining & Quarrying,2017,12
+Mining & Quarrying,2018,28
+Mining & Quarrying,2019,20
+Mining & Quarrying,2020,18
+Mining & Quarrying,2021,26
+Mining & Quarrying,2022,32
+Mining & Quarrying,2023,53
+Mining & Quarrying,2024,62
+"Real Estate,Renting,Bus Servic",2010,2550
+"Real Estate,Renting,Bus Servic",2011,3666
+"Real Estate,Renting,Bus Servic",2012,3526
+"Real Estate,Renting,Bus Servic",2013,4009
+"Real Estate,Renting,Bus Servic",2014,5151
+"Real Estate,Renting,Bus Servic",2015,5460
+"Real Estate,Renting,Bus Servic",2016,5930
+"Real Estate,Renting,Bus Servic",2017,5835
+"Real Estate,Renting,Bus Servic",2018,6403
+"Real Estate,Renting,Bus Servic",2019,19668
+"Real Estate,Renting,Bus Servic",2020,19675
+"Real Estate,Renting,Bus Servic",2021,26955
+"Real Estate,Renting,Bus Servic",2022,40608
+"Real Estate,Renting,Bus Servic",2023,64520
+"Real Estate,Renting,Bus Servic",2024,73090
+Social & Personal Services,2010,1471
+Social & Personal Services,2011,1527
+Social & Personal Services,2012,1571
+Social & Personal Services,2013,1665
+Social & Personal Services,2014,1982
+Social & Personal Services,2015,2510
+Social & Personal Services,2016,3084
+Social & Personal Services,2017,3163
+Social & Personal Services,2018,3200
+Social & Personal Services,2019,4965
+Social & Personal Services,2020,4685
+Social & Personal Services,2021,7457
+Social & Personal Services,2022,9483
+Social & Personal Services,2023,9439
+Social & Personal Services,2024,11269
+Trading & Services,2010,9024
+Trading & Services,2011,8155
+Trading & Services,2012,9084
+Trading & Services,2013,9493
+Trading & Services,2014,10178
+Trading & Services,2015,10495
+Trading & Services,2016,9630
+Trading & Services,2017,8792
+Trading & Services,2018,9170
+Trading & Services,2019,12681
+Trading & Services,2020,14308
+Trading & Services,2021,27392
+Trading & Services,2022,32414
+Trading & Services,2023,35971
+Trading & Services,2024,42824
+"Trasport,Storage & Communicati",2010,719
+"Trasport,Storage & Communicati",2011,898
+"Trasport,Storage & Communicati",2012,1101
+"Trasport,Storage & Communicati",2013,1321
+"Trasport,Storage & Communicati",2014,1598
+"Trasport,Storage & Communicati",2015,1399
+"Trasport,Storage & Communicati",2016,1130
+"Trasport,Storage & Communicati",2017,851
+"Trasport,Storage & Communicati",2018,884
+"Trasport,Storage & Communicati",2019,1669
+"Trasport,Storage & Communicati",2020,1726
+"Trasport,Storage & Communicati",2021,3702
+"Trasport,Storage & Communicati",2022,5699
+"Trasport,Storage & Communicati",2023,6674
+"Trasport,Storage & Communicati",2024,6994
+التشييد والبناء,2010,7
+التشييد والبناء,2011,3
+التشييد والبناء,2012,6
+التشييد والبناء,2013,10
+التشييد والبناء,2014,13
+التشييد والبناء,2015,9
+التشييد والبناء,2016,4
+التشييد والبناء,2017,10
+التشييد والبناء,2018,14
+التشييد والبناء,2019,6
+التشييد والبناء,2020,8
+التشييد والبناء,2021,6
+التشييد والبناء,2022,17
+التشييد والبناء,2023,23
+التشييد والبناء,2024,27
+الوساطة المالية,2023,4
+الوساطة المالية,2024,4
+خدمات مجتمعية و شخصية,2010,5
+خدمات مجتمعية و شخصية,2011,2
+خدمات مجتمعية و شخصية,2012,7
+خدمات مجتمعية و شخصية,2013,6
+خدمات مجتمعية و شخصية,2014,3
+خدمات مجتمعية و شخصية,2021,3
+خدمات مجتمعية و شخصية,2022,5
+خدمات مجتمعية و شخصية,2023,20
+خدمات مجتمعية و شخصية,2024,31
+صناعات تحويلية,2022,7
+صناعات تحويلية,2023,1
+عقارات و تأجير و خدمات أعمال,2011,3
+عقارات و تأجير و خدمات أعمال,2012,4
+عقارات و تأجير و خدمات أعمال,2014,3
+عقارات و تأجير و خدمات أعمال,2015,1
+عقارات و تأجير و خدمات أعمال,2016,1
+عقارات و تأجير و خدمات أعمال,2017,2
+عقارات و تأجير و خدمات أعمال,2018,3
+عقارات و تأجير و خدمات أعمال,2019,5
+عقارات و تأجير و خدمات أعمال,2020,1
+عقارات و تأجير و خدمات أعمال,2021,1
+عقارات و تأجير و خدمات أعمال,2022,1
+عقارات و تأجير و خدمات أعمال,2023,3
+عقارات و تأجير و خدمات أعمال,2024,5

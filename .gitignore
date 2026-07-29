@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large data files (regenerate via notebooks/01_cleaning_and_eda.ipynb — see README)
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.db
+powerbi/licenses.csv
+
+.streamlit/
